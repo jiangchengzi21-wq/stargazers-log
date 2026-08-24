@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "owner": "octocat",
+    "repo": "Hello-World",
+    "description": "My first repository on GitHub!",
+    "url": "https://github.com/octocat/Hello-World",
+    "language": "JavaScript",
+    "stars": 1500,
+    "starred_at": "2026-08-20T12:34:56Z"
+  },
+  {
+    "id": 2,
+    "owner": "torvalds",
+    "repo": "linux",
+    "description": "Linux kernel source tree",
+    "url": "https://github.com/torvalds/linux",
+    "language": "C",
+    "stars": 150000,
+    "starred_at": "2026-07-01T08:00:00Z"
+  },
+  {
+    "id": 3,
+    "owner": "sindresorhus",
+    "repo": "awesome",
+    "description": "A curated list of awesome lists",
+    "url": "https://github.com/sindresorhus/awesome",
+    "language": "Markdown",
+    "stars": 200000,
+    "starred_at": "2026-06-15T17:20:00Z"
+  }
+]

@@ -2,11 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Stargazers log</title>
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <h1>Stargazers log</h1>
-    <p>A log of the repositories I've starred.</p>
+    <div class="container">
+      <header>
+        <h1>Stargazers log</h1>
+        <p>A log of the repositories I've starred.</p>
+      </header>
+
+      <div id="status" class="small"></div>
+
+      <ul id="events" aria-live="polite">
+        <li class="loading">Loading…</li>
+      </ul>
+
+      <footer style="margin-top:1.5rem; color: #6b7280; font-size:0.95rem;">
+        <p>This page loads a local <code>events.json</code> file and renders a list of starred repositories using JavaScript. The sample structure is based on GitHub's documentation examples for creating and changing files in a repository.</p>
+      </footer>
+    </div>
+
+    <script src="script.js" defer></script>
   </body>
 </html>
-

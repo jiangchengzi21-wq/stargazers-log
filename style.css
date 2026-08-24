@@ -1,0 +1,67 @@
+/* style.css - simple styles for the starred repositories list */
+:root{
+  --bg: #f7f9fc;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --accent: #0366d6;
+}
+
+*{box-sizing:border-box}
+body{
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Noto Sans",sans-serif;
+  margin:0;
+  padding:2rem 1rem;
+  background:var(--bg);
+  color:#111827;
+}
+.container{
+  max-width:900px;
+  margin:0 auto;
+}
+header h1{
+  margin:0 0 .25rem 0;
+  font-size:1.75rem;
+}
+header p{
+  margin:0 0 1.25rem 0;
+  color:var(--muted);
+}
+#events{
+  list-style:none;
+  padding:0;
+  margin:0;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:.75rem;
+}
+.event{
+  background:var(--card);
+  border:1px solid rgba(16,24,40,0.06);
+  padding:1rem;
+  border-radius:8px;
+  display:flex;
+  align-items:flex-start;
+  gap:0.75rem;
+}
+.event .meta{
+  margin-left:auto;
+  text-align:right;
+  color:var(--muted);
+  min-width:120px;
+}
+.event h3{
+  margin:0 0 .25rem 0;
+  font-size:1.05rem;
+}
+.event a{
+  color:var(--accent);
+  text-decoration:none;
+}
+.event a:hover{ text-decoration:underline }
+.event p{ margin:0; color:var(--muted) }
+.small{ font-size:.9rem; color:var(--muted) }
+.loading{ color:var(--muted); padding:1rem 0 }
+
+@media(min-width:700px){
+  #events{ grid-template-columns:1fr 1fr }
+}
